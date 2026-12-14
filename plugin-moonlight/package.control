@@ -1,0 +1,9 @@
+Package: enigma2-plugin-extensions-moonlight
+Version: 0.5.0
+Architecture: armv7ahf-neon
+License: GPL-3.0-or-later
+Maintainer: Enigma2 plugin development contributors
+Section: base
+Priority: optional
+Depends: enigma2, avahi-utils, avahi-daemon, libopus0, libusb-1.0-0, gstreamer1.0-plugins-base-app, gstreamer1.0-plugin-dvbmediasink, gstreamer1.0-plugins-bad-videoparsersbad
+Description: Moonlight client for Enigma2 with low-latency cloud gaming and desktop streaming via NVIDIA GameStream.

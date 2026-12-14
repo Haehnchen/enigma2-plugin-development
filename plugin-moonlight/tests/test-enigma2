@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+test_plugin=/usr/lib/enigma2/python/Plugins/Extensions/MoonlightTest
+mkdir -p "$test_plugin"
+touch "$test_plugin/__init__.py"
+cp "$(dirname "$0")/test-plugin.py" "$test_plugin/plugin.py"
+log=$(mktemp)
+trap 'rm -f "$log"' EXIT
+export ENIGMA2_MOONLIGHT_KEYS=/tmp/test-keys
+if [[ -n "${TEST_KEYS:-}" ]]; then
+    mkdir -p "$ENIGMA2_MOONLIGHT_KEYS"
+    cp "$TEST_KEYS"/{client.pem,key.pem,client.p12,uniqueid.dat} "$ENIGMA2_MOONLIGHT_KEYS/"
+else
+    export MOONLIGHT_TEST_CARD=/tmp/test.h264
+    cat > "$MOONLIGHT_TEST_CARD"
+    test -s "$MOONLIGHT_TEST_CARD"
+fi
+if timeout --kill-after=5s 45s xvfb-run -a -s '-screen 0 1280x720x24 -nolisten tcp' enigma2 >"$log" 2>&1 &&
+   grep -F '[MoonlightTest] PASS' "$log"; then
+    exit 0
+fi
+grep -E -A8 "MoonlightTest|MoonlightClient/|eConsoleAppContainer" "$log" || true
+tail -25 "$log" >&2
+exit 1

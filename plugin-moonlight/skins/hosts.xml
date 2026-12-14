@@ -1,0 +1,27 @@
+<screen name="Moonlight" position="center,center" size="1080,384" resolution="1280,720">
+    <widget source="pcs" render="Listbox" position="16,14" size="1048,208" scrollbarMode="showOnDemand">
+        <templates>
+            <template name="Default" fonts="Body;23,Body;20">
+                <mode name="default" itemHeight="52">
+                    <text index="name" position="12,0" size="248,52" font="0" verticalAlignment="center" wrap="ellipsis" />
+                    <text index="address" position="276,0" size="180,52" font="1" verticalAlignment="center" />
+                    <text index="profile" position="474,0" size="330,52" font="1" verticalAlignment="center" />
+                    <text index="state" position="819,0" size="195,52" font="1" verticalAlignment="center" horizontalAlignment="right" />
+                </mode>
+            </template>
+        </templates>
+    </widget>
+    <widget name="status" position="26,225" size="1028,60" font="Body;20" valign="center" />
+    <ePixmap position="26,301" size="28,20" pixmap="buttons/key_ok.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_ok" position="62,292" size="240,38" font="Body;20" valign="center" />
+    <ePixmap position="554,301" size="28,20" pixmap="buttons/key_info.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_info" position="590,292" size="240,38" font="Body;20" valign="center" />
+    <ePixmap position="26,346" size="28,20" pixmap="buttons/key_red.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_red" position="62,337" size="190,38" font="Body;20" valign="center" />
+    <ePixmap position="290,346" size="28,20" pixmap="buttons/key_green.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_green" position="326,337" size="190,38" font="Body;20" valign="center" />
+    <ePixmap position="554,346" size="28,20" pixmap="buttons/key_yellow.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_yellow" position="590,337" size="190,38" font="Body;20" valign="center" />
+    <ePixmap position="818,346" size="28,20" pixmap="buttons/key_blue.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_blue" position="854,337" size="176,38" font="Body;20" valign="center" />
+</screen>

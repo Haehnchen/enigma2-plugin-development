@@ -1,0 +1,15 @@
+<screen name="MoonlightStreamBar" position="center,e-215" size="1160,182" resolution="1280,720"
+        flags="wfNoBorder" backgroundColor="infobar-bkgrnd" zPosition="3">
+    <widget name="app" position="28,12" size="820,38" font="Body;28" foregroundColor="key_text" noWrap="1" transparent="1" />
+    <widget name="mode" position="862,15" size="268,36" font="Body;23" foregroundColor="infobar-frgrnd" halign="right" transparent="1" />
+    <widget name="video" position="28,55" size="1100,32" font="Body;23" foregroundColor="key_text" transparent="1" />
+    <widget name="latency" position="28,92" size="1100,30" font="Body;21" foregroundColor="infobar-frgrnd" transparent="1" />
+    <ePixmap position="28,143" size="28,20" pixmap="buttons/key_red.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_red" position="64,137" size="204,32" font="Body;21" valign="center" foregroundColor="key_text" transparent="1" />
+    <widget name="icon_green" position="300,143" size="28,20" pixmap="buttons/key_green.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_green" position="336,137" size="242,32" font="Body;21" valign="center" foregroundColor="key_text" transparent="1" />
+    <ePixmap position="600,143" size="28,20" pixmap="buttons/key_yellow.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_yellow" position="636,137" size="204,32" font="Body;21" valign="center" foregroundColor="key_text" transparent="1" />
+    <ePixmap position="886,143" size="28,20" pixmap="buttons/key_blue.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_blue" position="922,137" size="208,32" font="Body;21" valign="center" foregroundColor="key_text" transparent="1" />
+</screen>

@@ -1,0 +1,24 @@
+<screen name="MoonlightLibrary" position="center,center" size="1080,384" resolution="1280,720">
+    <widget source="apps" render="Listbox" position="18,14" size="1044,300" listOrientation="grid"
+            itemSpacing="12,0" scrollbarMode="showNever">
+        <templates>
+            <template name="Default" fonts="Body;22,Body;64">
+                <mode name="default" itemWidth="252" itemHeight="300">
+                    <text index="initial" position="36,10" size="180,240" font="1"
+                          backgroundColor="secondBG" backgroundColorSelected="secondBG"
+                          foregroundColor="window-fg" foregroundColorSelected="window-fg"
+                          horizontalAlignment="center" verticalAlignment="center" />
+                    <pixmap index="art" position="36,10" size="180,240" alpha="blend" scale="centerScaled" />
+                    <text index="title" position="8,254" size="236,38" font="0"
+                          horizontalAlignment="center" verticalAlignment="center" wrap="ellipsis" />
+                </mode>
+            </template>
+        </templates>
+    </widget>
+    <ePixmap position="26,341" size="28,20" pixmap="buttons/key_ok.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_ok" position="62,332" size="240,38" font="Body;20" valign="center" />
+    <ePixmap position="380,341" size="28,20" pixmap="buttons/key_red.png" scale="centerScaled" alphatest="blend" conditional="key_red" />
+    <widget name="key_red" position="416,332" size="340,38" font="Body;20" valign="center" conditional="key_red" />
+    <ePixmap position="870,341" size="28,20" pixmap="buttons/key-exit.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_exit" position="906,332" size="154,38" font="Body;20" valign="center" />
+</screen>

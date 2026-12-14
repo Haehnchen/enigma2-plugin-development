@@ -1,0 +1,10 @@
+<screen name="MoonlightGamepadTest" position="center,center" size="960,360" resolution="1280,720">
+    <widget name="status" position="24,22" size="912,40" font="Body;24" valign="center" />
+    <widget name="buttons" position="24,86" size="912,74" font="Body;26" valign="center" />
+    <widget name="triggers" position="24,174" size="912,40" font="Body;22" valign="center" />
+    <widget name="sticks" position="24,226" size="912,40" font="Body;22" valign="center" />
+    <widget name="icon_green" position="24,315" size="28,20" pixmap="buttons/key_green.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_green" position="60,306" size="370,38" font="Body;20" valign="center" />
+    <ePixmap position="748,315" size="28,20" pixmap="buttons/key-exit.png" scale="centerScaled" alphatest="blend" />
+    <widget name="key_exit" position="784,306" size="154,38" font="Body;20" valign="center" />
+</screen>

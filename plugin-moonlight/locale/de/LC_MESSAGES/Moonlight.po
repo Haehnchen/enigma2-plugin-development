@@ -1,0 +1,250 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Moonlight 0.5.0\n"
+"Language: de\n"
+"PO-Revision-Date: 2026-12-14 10:10+0100\n"
+"Last-Translator: Enigma2 plugin development contributors\n"
+"Language-Team: German\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "A higher bitrate improves picture quality but requires more bandwidth."
+msgstr "Eine höhere Bitrate verbessert die Bildqualität und benötigt mehr Bandbreite."
+
+msgid "Active session"
+msgstr "Aktive Sitzung"
+
+msgid "Add PC"
+msgstr "PC hinzufügen"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Cannot reach Sunshine."
+msgstr "Sunshine ist nicht erreichbar. Bitte IP-Adresse und Server prüfen."
+
+msgid "Cannot read Sunshine app list"
+msgstr "Die App-Liste konnte nicht geladen werden."
+
+msgid "Cannot read servers.json. Check the file before editing."
+msgstr "Die Serverliste ist nicht lesbar. Bitte servers.json prüfen."
+
+msgid "Check the address and name."
+msgstr "Bitte Adresse und Namen prüfen."
+
+msgid "Connecting to Sunshine…"
+msgstr "Verbindung zu Sunshine wird aufgebaut …"
+
+msgid "Connection timed out."
+msgstr "Zeitüberschreitung beim Verbindungsaufbau."
+
+msgid "Could not quit the active app. Reload the app list."
+msgstr "Die App ließ sich nicht beenden. Bitte die App-Liste neu laden."
+
+msgid "Could not save the server list."
+msgstr "Die Serverliste konnte nicht gespeichert werden."
+
+#, python-format
+msgid "Decoder offset  %s"
+msgstr "Decoder-Versatz  %s"
+
+msgid "Disconnect"
+msgstr "Trennen"
+
+#, python-format
+msgid "Disconnected. Last video codec: %s"
+msgstr "Verbindung getrennt. Letzter Videocodec: %s"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Enter"
+msgstr "Eingabetaste"
+
+#, python-format
+msgid "Enter PIN %s in Sunshine on your PC."
+msgstr "Am PC in Sunshine die PIN %s eingeben."
+
+msgid "Enter the PC address with the number keys. Left and right switch fields."
+msgstr "Die IP-Adresse des PCs mit den Zifferntasten eingeben. Links und rechts wechseln das Feld."
+
+msgid "Forward gamepad"
+msgstr "Gamepad weiterleiten"
+
+msgid "Frame rate"
+msgstr "Bildrate"
+
+msgid "Gamepad"
+msgstr "Gamepad"
+
+#, python-format
+msgid "Gamepad connected (%s)"
+msgstr "Gamepad verbunden (%s)"
+
+msgid "Gamepad test"
+msgstr "Gamepad-Test"
+
+msgid "IPv4 address"
+msgstr "IPv4-Adresse"
+
+msgid "Keyboard"
+msgstr "Tastatur"
+
+#, python-format
+msgid "Moonlight connection ended (%s)"
+msgstr "Moonlight-Verbindung beendet (%s)"
+
+msgid "Moonlight could not start."
+msgstr "Moonlight konnte nicht gestartet werden."
+
+msgid "Moonlight helper missing for this CPU. In Docker, run make dev."
+msgstr "Moonlight fehlt für diese CPU. Für Docker bitte make dev ausführen."
+
+msgid "Moonlight stream connection failed"
+msgstr "Die Verbindung zum Stream ist fehlgeschlagen."
+
+msgid "Moonlight · Add PC"
+msgstr "Moonlight · PC hinzufügen"
+
+#, python-format
+msgid "Moonlight · Apps on %s (%d)"
+msgstr "Moonlight · Apps auf %s (%d)"
+
+msgid "Moonlight · Edit PC"
+msgstr "Moonlight · PC bearbeiten"
+
+msgid "Mouse"
+msgstr "Maus"
+
+msgid "Mouse mode"
+msgstr "Mausmodus"
+
+#, python-format
+msgid "Network RTT  %s      Host  %s      Decoder offset  %s"
+msgstr "Netzwerk (RTT)  %s      PC  %s      Decoder-Versatz  %s"
+
+msgid "No apps available on this PC."
+msgstr "Dieser PC bietet keine Apps an."
+
+msgid "No gamepad"
+msgstr "Kein Gamepad"
+
+msgid "Offline"
+msgstr "Offline"
+
+msgid "Online · pair"
+msgstr "Online · koppeln"
+
+msgid "Online · paired"
+msgstr "Online · gekoppelt"
+
+msgid "PC name (optional)"
+msgstr "PC-Name (optional)"
+
+msgid "Pair"
+msgstr "Koppeln"
+
+msgid "Pair with Sunshine first"
+msgstr "Bitte zuerst mit BLAU koppeln."
+
+msgid "Prefer H.265 (HEVC)"
+msgstr "H.265 (HEVC) bevorzugen"
+
+msgid "Prefer H.265 if both devices support it. H.264 remains available."
+msgstr "H.265 bevorzugen, wenn beide Geräte es unterstützen. H.264 bleibt verfügbar."
+
+msgid "Press BLUE to pair for the first time."
+msgstr "Zum ersten Koppeln BLAU drücken."
+
+msgid "Press OK to add a PC or YELLOW to search the network."
+msgstr "OK fügt einen PC hinzu. GELB durchsucht das Netzwerk."
+
+msgid "Press OK to enter a name. Leave it empty to use the name from Sunshine."
+msgstr "Mit OK einen Namen eingeben. Bei leerem Feld wird der Name aus Sunshine verwendet."
+
+#, python-format
+msgid "Quit %s on the PC? Unsaved progress may be lost."
+msgstr "%s auf dem PC beenden? Ungespeicherte Spielstände können verloren gehen."
+
+msgid "Quit active app"
+msgstr "Laufende App beenden"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Remove this PC from the list"
+msgstr "Diesen PC aus der Liste entfernen"
+
+msgid "Remove this PC from the list?"
+msgstr "Diesen PC aus der Liste entfernen?"
+
+msgid "Resolution"
+msgstr "Auflösung"
+
+msgid "Resume"
+msgstr "Fortsetzen"
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Searching for Sunshine PCs…"
+msgstr "Suche nach Sunshine-PCs …"
+
+msgid "Select the number of frames per second. 60 fps gives smoother motion."
+msgstr "Die Anzahl der Bilder pro Sekunde auswählen. Mit 60 Bildern pro Sekunde wirken Bewegungen flüssiger."
+
+msgid "Select the video resolution requested from Sunshine."
+msgstr "Die gewünschte Auflösung für den Videostream auswählen."
+
+msgid "Send input from one gamepad to the PC and enable mouse mode with Green."
+msgstr "Ein Gamepad an den PC weiterleiten. Mit GRÜN lässt sich im Stream der Mausmodus umschalten."
+
+msgid "Send text to PC"
+msgstr "Text an den PC senden"
+
+msgid "Show apps"
+msgstr "Apps anzeigen"
+
+msgid "Start"
+msgstr "Starten"
+
+msgid "Sunshine could not start the app"
+msgstr "Sunshine konnte die App nicht starten."
+
+msgid "Sunshine pairing failed"
+msgstr "Das Koppeln mit Sunshine ist fehlgeschlagen."
+
+msgid "Moonlight client for low-latency cloud gaming"
+msgstr "Moonlight-Client für Cloud-Gaming mit geringer Latenz"
+
+msgid "Test gamepad"
+msgstr "Gamepad testen"
+
+msgid "Test vibration"
+msgstr "Vibration testen"
+
+msgid "The active app changed. Reload the app list."
+msgstr "Die laufende App hat gewechselt. Bitte die App-Liste neu laden."
+
+msgid "This PC is already in the list."
+msgstr "Dieser PC ist bereits in der Liste."
+
+msgid "USB vibration failed"
+msgstr "USB-Vibration fehlgeschlagen"
+
+msgid "Video codec"
+msgstr "Videocodec"
+
+msgid "Video ended."
+msgstr "Wiedergabe beendet."
+
+#, python-format
+msgid "Video error: %s"
+msgstr "Videofehler: %s"
+
+msgid "Waiting for gamepad…"
+msgstr "Warte auf ein Gamepad …"

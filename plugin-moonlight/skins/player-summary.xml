@@ -1,0 +1,20 @@
+<screen name="MoonlightSummary" position="0,0" size="480,320" resolution="480,320"
+        flags="wfNoBorder" backgroundColor="#000000">
+    <widget name="brand" position="12,119" size="456,82" font="FdLcD;62" foregroundColor="#87CEFA"
+            halign="center" valign="center" transparent="1" noWrap="1" />
+    <widget name="app" position="12,3" size="456,66" font="FdLcD;55" fontScale="size;22"
+            foregroundColor="#87CEFA" halign="center" valign="center" transparent="1" noWrap="1" />
+    <widget name="video" position="16,69" size="448,42" font="FdLcD;30" fontScale="size;20"
+            halign="center" valign="center" transparent="1" noWrap="1" />
+    <widget name="delay" position="12,112" size="456,57" font="FdLcD;40" fontScale="size;23"
+            halign="center" valign="center" transparent="1" noWrap="1" />
+    <widget name="divider" position="16,175" size="448,2" backgroundColor="#888888" />
+    <widget name="network" position="20,194" size="205,48" font="FdLcD;35" fontScale="size;20"
+            valign="center" noWrap="1" />
+    <widget name="rate" position="228,194" size="232,48" font="FdLcD;35" fontScale="size;20"
+            valign="center" halign="right" noWrap="1" />
+    <widget name="mode" position="20,258" size="285,46" font="FdLcD;36" fontScale="size;22" noWrap="1" />
+    <widget source="global.CurrentTime" render="Label" position="320,258" size="140,46" font="FdLcD;40" halign="right">
+        <convert type="ClockToText" />
+    </widget>
+</screen>

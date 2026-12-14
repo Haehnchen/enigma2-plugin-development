@@ -11,6 +11,7 @@ Each `plugin-*` directory contains one plugin's source code, assets, tests, and 
 | [Crypto Market](plugin-crypto-market/README.md) | Crypto watchlist with prices and candlestick charts. |
 | [Twitch Player](plugin-twitch-player/README.md) | Twitch player with account linking and a live chat overlay. |
 | [Joyn Player](plugin-joyn-player/README.md) | Joyn live TV and video catalog with on-receiver playback. |
+| [Moonlight Client](plugin-moonlight/README.md) | [Moonlight](https://moonlight-stream.org/) client for low-latency game and desktop streaming with gamepad support. Uses NVIDIA’s GameStream protocol to connect to hosts such as [Sunshine](https://github.com/LizardByte/Sunshine). |
 | [Hello World](plugin-hello-world/README.md) | Opens a “Hello World!” dialog from the Extensions menu. |
 | [Standby XL](plugin-standby-xl/README.md) | Standby clock and date for 480 × 320 front displays. |
 
@@ -45,13 +46,17 @@ Stop the container with `Ctrl+C` in the terminal running `make start`, or run `m
 
 Compose mounts the plugin directories read-only under `/usr/lib/enigma2/python/Plugins/Extensions/`. Edit files on the host and run `make restart` to reload your changes. You can also start the environment directly with `docker compose up --build`.
 
-Run `make test` from the plugin's directory. Each plugin README describes its tests.
+Run `make test` from the plugin's directory.
+
+To try Moonlight in the development container, run `make -C plugin-moonlight dev` from the repository root first. This builds the native client for x86-64.
 
 To capture the development container's current display, run `make screenshot` to save `enigma2.png`.
 
 ### Build installable packages
 
 Run `make dist` with Python 3 to build one `.ipk` per plugin in `dist/`. Run the same target from a plugin directory to build just that plugin.
+
+The Moonlight package build uses Docker to cross-compile the native client for ARMv7 receivers.
 
 Set the base version in `package.control`. Release builds append a commit count and short hash so `opkg` can recognize updates.
 
